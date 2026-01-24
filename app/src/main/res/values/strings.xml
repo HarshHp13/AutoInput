@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Auto Input</string>
+    <string name="accessibility_service_description">This service allows AutoInput to interact with the screen.</string>
+    <string name="plugin_name">AutoInput Get Text</string>
+    <string name="perform_action_plugin_name">AutoInput Perform Action</string>
+    <string name="wait_for_element_plugin_name">AutoInput Wait for Element</string>
+</resources>
